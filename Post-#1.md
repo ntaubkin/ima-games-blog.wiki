@@ -1,0 +1,5 @@
+I really enjoyed the exercise that the beginning of Worlds Unfolding takes us through. Building a virtual space step-by-step really breaks down the otherwise daunting task of creating a space like this, for a newbie like me. My first thought was to build upon an audio project that I did last semester, and use a VR space to recreate a gay dance club from the 70s/80s, and use audio from interviews I conducted to help inform the space.
+
+The examples that were shown were also cool to explore. I especially liked playing with the kunstkaputt world that allowed the user to generate Ai versions of electronic music. 
+
+It was interesting to read "An Account of Peach Blossom Spring" in the context of this class, because it immediately made me imagine this story as a VR space, with the user being the fisherman and getting to travel back and forth. 
