@@ -1,0 +1,2 @@
+What sets games apart in terms of cultural resistance, relative to other mediums of art, is their interactivity. Sitting still while watching a movie versus having to think through and play with the themes of cultural resistance allows for themes of resistance to enter muscle memory. The section about modifications in the reading , where you can't necessarily glitch or mod forms of art that you passively interact with. "Breaking" a game is a resistance in and of itself.
+
